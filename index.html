@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArchiusDev</title>
+<meta name="description" content="ArchiusDev is an independent game studio in Canada. Home of Mancalero.">
+<meta property="og:title" content="ArchiusDev">
+<meta property="og:description" content="Independent games from Canada. Home of Mancalero.">
+<meta property="og:image" content="assets/mancalero/capsule.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="./">Archius<span>Dev</span></a>
+  <nav>
+    <a href="#games">Games</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Independent game studio · Canada</p>
+    <h1>Pick a world.</h1>
+    <p class="lede">Small games built around one big idea, made to be played one more time.</p>
+    <div class="chips">
+      <a class="chip chip--m" href="#mancalero"><img src="assets/mancalero/portrait.jpg" alt=""><span><b>Mancalero</b><small>Out now</small></span></a>
+    </div>
+  </section>
+
+  <section id="games" class="games">
+
+    <article id="mancalero" class="game game--m">
+      <div class="game__bg" style="background-image:url(assets/mancalero/hero.jpg)"></div>
+      <div class="game__inner">
+        <a class="game__art" href="https://store.steampowered.com/app/4811700/Mancalero/"><img src="assets/mancalero/capsule.jpg" alt="Mancalero" width="1232" height="706"></a>
+        <div class="game__text">
+          <p class="status status--live">Out now · Windows &amp; Mac</p>
+          <h2>Mancalero</h2>
+          <p class="pitch">Plan one perfect move and watch it chain into millions of points.</p>
+          <p>A roguelike built on Mancala, the board game of moving stones from pit to pit. Collect marbles that burn, multiply and swallow whole pits, build a combo engine and climb 8 tables, each with a boss that changes the rules.</p>
+          <ul class="tags"><li>Roguelike</li><li>Strategy</li><li>Board game</li></ul>
+          <div class="buttons">
+            <a class="btn btn--primary" href="https://store.steampowered.com/app/4811700/Mancalero/">Get it on Steam</a>
+            <a class="btn" href="https://store.steampowered.com/app/4861930/">Free demo</a>
+            <a class="btn btn--ghost" href="mancalero/">Press kit</a>
+          </div>
+          <p class="extra">Expansion: <a href="https://store.steampowered.com/app/5571030/">Table Tournament DLC</a></p>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <section id="about" class="about">
+    <div>
+      <h2>About</h2>
+      <p>ArchiusDev is an independent game studio in Canada, run by one developer and working with artists and musicians along the way. Mancalero's key art is by HolaWonder and its soundtrack by MeloEclipse.</p>
+      <p>Development is shared openly: short devlogs, behind-the-scenes clips and the occasional sales breakdown.</p>
+    </div>
+    <div class="follow">
+      <a href="https://discord.gg/aWSUUYeFTD" class="btn btn--primary">Join the Discord</a>
+      <ul class="socials">
+        <li><a href="https://www.youtube.com/@Archius">YouTube</a></li>
+        <li><a href="https://www.tiktok.com/@archiusgamedev">TikTok</a></li>
+        <li><a href="https://www.instagram.com/archiusdev/">Instagram</a></li>
+        <li><a href="https://x.com/ArchiusDev">X</a></li>
+        <li><a href="https://bsky.app/profile/archiusdev.bsky.social">Bluesky</a></li>
+        <li><a href="https://www.threads.com/@archiusdev">Threads</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61595268991405">Facebook</a></li>
+        <li><a href="https://space.bilibili.com/3707052637554989">Bilibili</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="foot">
+  <p>Press, creators and partners: <a class="email" href="mailto:press@archiusdev.com">press@archiusdev.com</a></p>
+  <p class="small">© <span id="y">2026</span> ArchiusDev</p>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
