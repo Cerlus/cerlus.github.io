@@ -75,6 +75,9 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
 
 .foot{max-width:var(--wrap);margin:0 auto;padding:32px 16px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
 .foot .email{color:var(--ink);font-weight:600;white-space:nowrap}
+.foot .contacts{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:14px 40px;margin-bottom:18px}
+.foot .contacts li{display:flex;flex-direction:column;gap:2px}
+.foot .contacts span{font-size:13px;letter-spacing:.06em;text-transform:uppercase}
 .small{font-size:13px;margin-top:8px}
 
 @media (max-width:860px){
