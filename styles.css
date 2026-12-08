@@ -115,5 +115,5 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
   .socials{gap:0 6px}
   .socials a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-inline:6px}
   .foot .email{display:inline-flex;align-items:center;min-height:44px}
-  .extra a,.small a,.news__note a{display:inline-block;padding:14px 4px;margin:-14px -4px}
+  .extra a,.small a,.news__note a,.legal a{display:inline-block;padding:14px 4px;margin:-14px -4px}
 }
