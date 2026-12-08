@@ -1,7 +1,7 @@
 :root{
   --bg:#0f0d14; --bg2:#17141f; --ink:#f4efe6; --muted:#a79fb4; --line:#2a2533;
   --accent:#3ecfb2;
-  --m:#3d7bea; --m2:#f08a3c; --g:#efc57a; --g2:#2b2350;
+  --m:#3ecfb2; --m2:#f08a3c; --g:#efc57a; --g2:#2b2350;
   --radius:18px; --wrap:1180px;
 }
 *{box-sizing:border-box;margin:0}
@@ -39,10 +39,13 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
 .game__inner{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(20px,4vw,48px)}
 .game--g .game__inner{grid-template-columns:1fr 1.15fr}
 .game--g .game__art{order:2}
-.game__art{border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);transition:transform .3s}
+.game__art{position:relative;display:block;border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);transition:transform .3s}
 .game__art:hover{transform:translateY(-4px) rotate(-.4deg)}
 .game--m .game__art{outline:3px solid var(--m);outline-offset:-3px}
 .game--g .game__art{outline:3px solid var(--g);outline-offset:-3px}
+.game__art img{display:block;width:100%;height:auto}
+.game__loop{position:absolute;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px);border-radius:9px;object-fit:cover;opacity:0;transition:opacity .35s;pointer-events:none}
+.game__art.is-playing .game__loop{opacity:1}
 .game h2{font-size:clamp(36px,5vw,56px);font-weight:800;margin:6px 0 10px}
 .game--m h2{color:var(--accent)}
 .game--g h2{color:var(--g)}
@@ -59,8 +62,6 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
 .btn--ghost{background:transparent}
 .btn--primary{background:var(--accent);color:#06201b;border-color:transparent}
 .btn--primary:hover{background:#6fe0c9}
-.game--m .btn--primary{background:#2b6ee8;color:#fff}   /* a touch darker than --m: white text needs 4.5:1 (this is 4.7:1) */
-.game--m .btn--primary:hover{background:#1d65e7}
 .game--g .btn--primary{background:var(--g);color:#2e2620}
 .game--g .btn--primary:hover{background:#f7d595}
 .extra{margin-top:16px;font-size:14px;color:var(--muted)}
@@ -106,3 +107,13 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
 .news__form input:focus{outline:2px solid var(--accent);outline-offset:1px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (max-width:860px){.news{grid-template-columns:1fr;gap:18px}}
+
+/* Phones: every link gets a 44px tap target without changing the look. */
+@media (max-width:860px){
+  .top nav a{display:inline-flex;align-items:center;min-height:44px;padding-inline:4px}
+  .brand{display:inline-flex;align-items:center;min-height:44px}
+  .socials{gap:0 6px}
+  .socials a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-inline:6px}
+  .foot .email{display:inline-flex;align-items:center;min-height:44px}
+  .extra a,.small a,.news__note a{display:inline-block;padding:14px 4px;margin:-14px -4px}
+}

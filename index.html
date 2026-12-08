@@ -52,7 +52,7 @@
     <article id="mancalero" class="game game--m">
       <div class="game__bg" style="background-image:url(assets/mancalero/hero.jpg)"></div>
       <div class="game__inner">
-        <a class="game__art" href="https://store.steampowered.com/app/4811700/Mancalero/"><img src="assets/mancalero/capsule.jpg" alt="Mancalero" width="1232" height="706"></a>
+        <a class="game__art" href="https://store.steampowered.com/app/4811700/Mancalero/"><img src="assets/mancalero/capsule.jpg" alt="Mancalero" width="1232" height="706"><video class="game__loop" data-src="assets/mancalero/loop.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
         <div class="game__text">
           <p class="status status--live">Out now · Windows &amp; Mac</p>
           <h2>Mancalero</h2>
@@ -73,7 +73,7 @@
     <article id="good-shepherd" class="game game--g">
       <div class="game__bg" style="background-image:url(assets/goodshepherd/hero.jpg)"></div>
       <div class="game__inner">
-        <a class="game__art" href="https://store.steampowered.com/app/5638450/"><img src="assets/goodshepherd/capsule.jpg" alt="Good Shepherd" width="1232" height="706"></a>
+        <a class="game__art" href="https://store.steampowered.com/app/5638450/"><img src="assets/goodshepherd/capsule.jpg" alt="Good Shepherd" width="1232" height="706"><video class="game__loop" data-src="assets/goodshepherd/loop.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
         <div class="game__text">
           <p class="status status--soon">Coming soon · Wishlist now</p>
           <h2>Good Shepherd</h2>
@@ -120,6 +120,23 @@
   </ul>
   <p class="small">© <span id="y">2026</span> ArchiusDev · <a href="privacy/">Privacy</a></p>
 </footer>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+// Gameplay loops: play over the key art while the art or the Steam button is hovered (desktop), or while the card is on screen (phones).
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var touch=matchMedia('(hover: none)').matches;
+  document.querySelectorAll('.game').forEach(function(card){
+    var art=card.querySelector('.game__art'),v=card.querySelector('.game__loop');if(!art||!v)return;
+    function play(){if(!v.src)v.src=v.dataset.src;var p=v.play();if(p&&p.then)p.then(function(){art.classList.add('is-playing')}).catch(function(){})}
+    function stop(){art.classList.remove('is-playing');v.pause()}
+    if(touch&&'IntersectionObserver' in window){
+      new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?play():stop()})},{threshold:.6}).observe(art);
+    }else{
+      [art,card.querySelector('.btn--primary')].forEach(function(el){if(!el)return;el.addEventListener('mouseenter',play);el.addEventListener('mouseleave',stop);el.addEventListener('focus',play);el.addEventListener('blur',stop)});
+    }
+  });
+})();
+</script>
 </body>
 </html>
