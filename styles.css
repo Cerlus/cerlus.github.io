@@ -69,6 +69,11 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
 .about{max-width:var(--wrap);margin:0 auto;padding:64px 16px;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;border-top:1px solid var(--line)}
 .about h2{font-size:36px;font-weight:800;margin-bottom:14px}
 .about p{color:#d8d1e2;margin-bottom:12px;max-width:60ch}
+.about__label{font-family:Inter,system-ui,sans-serif;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:30px 0 8px}
+.about__mission{font-size:clamp(18px,2vw,21px);font-weight:600;color:var(--ink)!important;line-height:1.45}
+.about__list{list-style:none;padding:0;margin:0 0 14px;max-width:60ch}
+.about__list li{position:relative;padding-left:20px;color:#d8d1e2;margin-bottom:8px}
+.about__list li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:2px;border-radius:2px;background:var(--accent)}
 .follow{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
 .socials{display:flex;flex-wrap:wrap;gap:8px 14px;list-style:none;padding:0}
 .socials a{color:var(--muted);text-decoration:none;font-weight:500}
