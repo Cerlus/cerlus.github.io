@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArchiusDev</title>
+<meta name="description" content="ArchiusDev is an independent game studio in Canada. Home of Mancalero.">
+<meta property="og:title" content="ArchiusDev">
+<meta property="og:description" content="Independent games from Canada. Home of Mancalero.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://archiusdev.com/">
+<meta property="og:image" content="https://archiusdev.com/assets/archiusdev-social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The ArchiusDev logo: archiusdev with a teal full stop.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://archiusdev.com/assets/archiusdev-social-card.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f0d14">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="styles.css?v=20261218a">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="./"><img src="assets/archiusdev-wordmark-on-dark.svg" alt="ArchiusDev" width="158" height="28"></a>
+  <nav>
+    <a href="#games">Games</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Independent game studio · Canada</p>
+    <h1>Good games.</h1>
+    <p class="lede">Small games built around one big idea, made to be played one more time.</p>
+    <div class="chips">
+      <a class="chip chip--m" href="#mancalero"><img src="assets/mancalero/portrait.jpg" alt=""><span><b>Mancalero</b><small>Out now</small></span></a>
+      <!--GS:START-->
+      <a class="chip chip--g" href="#good-shepherd"><img src="assets/goodshepherd/portrait.jpg" alt=""><span><b>Good Shepherd</b><small>Coming soon</small></span></a>
+      <!--GS:END-->
+    </div>
+  </section>
+
+  <section id="games" class="games">
+
+    <article id="mancalero" class="game game--m">
+      <div class="game__bg" style="background-image:url(assets/mancalero/hero.jpg)"></div>
+      <div class="game__inner">
+        <a class="game__art" href="https://store.steampowered.com/app/4811700/Mancalero/"><img src="assets/mancalero/capsule.jpg" alt="Mancalero" width="1232" height="706"><video class="game__loop" data-src="assets/mancalero/loop.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
+        <div class="game__text">
+          <p class="status status--live">Out now · Windows &amp; Mac</p>
+          <h2>Mancalero</h2>
+          <p class="pitch">Plan one perfect move and watch it chain into millions of points.</p>
+          <p>A roguelike built on Mancala, the board game of moving stones from pit to pit. Collect marbles that burn, multiply and swallow whole pits, build a combo engine and climb 8 tables, each with a boss that changes the rules.</p>
+          <ul class="tags"><li>Roguelike</li><li>Strategy</li><li>Board game</li></ul>
+          <div class="buttons">
+            <a class="btn btn--primary" href="https://store.steampowered.com/app/4811700/Mancalero/">Get it on Steam</a>
+            <a class="btn" href="https://store.steampowered.com/app/4861930/">Free demo</a>
+            <a class="btn btn--ghost" href="mancalero/">Press kit</a>
+          </div>
+          <p class="extra">Expansion: <a href="https://store.steampowered.com/app/5571030/">Table Tournament DLC</a></p>
+        </div>
+      </div>
+    </article>
+
+    <!--GS:START-->
+    <article id="good-shepherd" class="game game--g">
+      <div class="game__bg" style="background-image:url(assets/goodshepherd/hero.jpg)"></div>
+      <div class="game__inner">
+        <a class="game__art" href="https://store.steampowered.com/app/5638450/"><img src="assets/goodshepherd/capsule.jpg" alt="Good Shepherd" width="1232" height="706"><video class="game__loop" data-src="assets/goodshepherd/loop.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a>
+        <div class="game__text">
+          <p class="status status--soon">Coming soon · Wishlist now</p>
+          <h2>Good Shepherd</h2>
+          <p class="pitch">Tend the flock by day, and go after the one lost by night.</p>
+          <p>Tend a flock of named sheep by day in a cozy first-person pasture. When one goes missing at night, take up your lamp and go after it: a turn-based dungeon crawl where every sheep you've cared for becomes a card in your deck.</p>
+          <ul class="tags"><li>Cozy</li><li>Deckbuilding</li><li>Dungeon crawler</li></ul>
+          <div class="buttons">
+            <a class="btn btn--primary" href="https://store.steampowered.com/app/5638450/">Wishlist on Steam</a>
+            <a class="btn btn--ghost" href="goodshepherd/">Press kit</a>
+          </div>
+        </div>
+      </div>
+    </article>
+    <!--GS:END-->
+
+  </section>
+
+  <!--NEWSLETTER:START-->
+  <section id="newsletter" class="news">
+    <div>
+      <h2>Monthly devlog letter</h2>
+      <p>One email a month: what's new in the games, behind-the-scenes notes and first word on demos, sales and new projects. No spam, unsubscribe anytime.</p>
+    </div>
+    <form class="news__form" action="{{NEWSLETTER_URL}}" method="post" target="_blank">
+      <label class="sr" for="news-email">Email address</label>
+      <input id="news-email" type="email" name="email" placeholder="you@example.com" required>
+      <button class="btn btn--primary" type="submit">Sign up</button>
+      <p class="news__note">By signing up you agree to get the monthly email from ArchiusDev. Unsubscribe anytime. <a href="privacy/">Privacy</a></p>
+    </form>
+  </section>
+  <!--NEWSLETTER:END-->
+
+  <section id="about" class="about">
+    <div>
+      <h2>About</h2>
+      <p>ArchiusDev is an independent game studio in Canada, run by one developer and working with artists and musicians along the way.</p>
+      <p>Development is shared openly: short devlogs, behind-the-scenes clips and the occasional sales breakdown.</p>
+
+      <h3 class="about__label">Mission</h3>
+      <p class="about__mission">ArchiusDev makes games by grace: good games that give hope and point to God.</p>
+
+      <h3 class="about__label">What you won't find in an ArchiusDev game</h3>
+      <ul class="about__list">
+        <li>Real-money gambling or loot boxes. Randomness in our games is part of the challenge, never something you pay to roll.</li>
+        <li>Microtransactions</li>
+        <li>Overtly occult themes</li>
+        <li>Sexualized content</li>
+      </ul>
+      <p>When a story calls for mature themes, they're rooted in context, with the creative freedom to tell the story and convey the message each game is meant to carry.</p>
+
+      <h3 class="about__label">Where we're headed</h3>
+      <p>Games launch on PC first, with console and mobile versions to follow as the studio grows, alongside a community that grows with each release.</p>
+
+      <h3 class="about__label">How we use AI</h3>
+      <p>ArchiusDev uses AI as a general-purpose tool for programming, localization and marketing, and we're still learning how it can help tell the stories we want to tell. Each game's store page lists how AI was used in that game. If any use of AI is a dealbreaker for you, we understand and respect that. God bless you!</p>
+    </div>
+    <div class="follow">
+      <a href="https://discord.gg/aWSUUYeFTD" class="btn btn--primary">Join the Discord</a>
+      <ul class="socials">
+        <li><a href="https://www.youtube.com/@Archius">YouTube</a></li>
+        <li><a href="https://www.tiktok.com/@archiusgamedev">TikTok</a></li>
+        <li><a href="https://www.instagram.com/archiusdev/">Instagram</a></li>
+        <li><a href="https://x.com/ArchiusDev">X</a></li>
+        <li><a href="https://bsky.app/profile/archiusdev.bsky.social">Bluesky</a></li>
+        <li><a href="https://www.threads.com/@archiusdev">Threads</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61595268991405">Facebook</a></li>
+        <li><a href="https://space.bilibili.com/3707052637554989">Bilibili</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="foot">
+  <ul class="contacts">
+    <li><span>General inquiries</span><a class="email" href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></li>
+    <li><span>Business</span><a class="email" href="mailto:{{BUSINESS_EMAIL}}">{{BUSINESS_EMAIL}}</a></li>
+  </ul>
+  <p class="small">© <span id="y">2026</span> ArchiusDev · <a href="privacy/">Privacy</a></p>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+// Gameplay loops: play over the key art while the art or the Steam button is hovered (desktop), or while the card is on screen (phones).
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var touch=matchMedia('(hover: none)').matches;
+  document.querySelectorAll('.game').forEach(function(card){
+    var art=card.querySelector('.game__art'),v=card.querySelector('.game__loop');if(!art||!v)return;
+    function play(){if(!v.src)v.src=v.dataset.src;var p=v.play();if(p&&p.then)p.then(function(){art.classList.add('is-playing')}).catch(function(){})}
+    function stop(){art.classList.remove('is-playing');v.pause()}
+    if(touch&&'IntersectionObserver' in window){
+      new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?play():stop()})},{threshold:.6}).observe(art);
+    }else{
+      [art,card.querySelector('.btn--primary')].forEach(function(el){if(!el)return;el.addEventListener('mouseenter',play);el.addEventListener('mouseleave',stop);el.addEventListener('focus',play);el.addEventListener('blur',stop)});
+    }
+  });
+})();
+</script>
+</body>
+</html>
