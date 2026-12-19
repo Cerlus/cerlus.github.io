@@ -89,6 +89,8 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
 .jams__head h2{font-size:clamp(26px,3vw,34px);font-weight:800;margin-bottom:6px}
 .jams__head p{color:var(--muted)}
 .jams .game h2{font-size:clamp(30px,4vw,44px)}
+.award{display:inline-flex;align-items:baseline;gap:8px;margin:2px 0 12px;padding:6px 14px;border-radius:10px;background:rgba(255,210,63,.12);border:1px solid rgba(255,210,63,.35);color:#f3e6b8;font-size:15px}
+.award b{color:var(--j);font-size:20px;font-weight:800}
 .extra{margin-top:16px;font-size:14px;color:var(--muted)}
 
 .about{max-width:var(--wrap);margin:0 auto;padding:64px 16px;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;border-top:1px solid var(--line)}
