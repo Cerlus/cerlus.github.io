@@ -1,7 +1,7 @@
 :root{
   --bg:#0f0d14; --bg2:#17141f; --ink:#f4efe6; --muted:#a79fb4; --line:#2a2533;
   --accent:#3ecfb2;
-  --m:#3ecfb2; --m2:#f08a3c; --g:#efc57a; --g2:#2b2350; --d:#ff6a55; --j:#ffd23f;
+  --m:#3ecfb2; --m2:#f08a3c; --g:#efc57a; --g2:#2b2350; --d:#ff6a55; --j:#ffd23f; --s:#c9c2b0;
   --radius:18px; --wrap:1180px;
 }
 *{box-sizing:border-box;margin:0}
@@ -38,6 +38,7 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
 .game__bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(28px) saturate(1.15);opacity:.55;z-index:-2;transform:scale(1.05)}
 .game::after{content:"";position:absolute;inset:0;z-index:-1}
 .game--m::after{background:linear-gradient(100deg,rgba(10,10,30,.55),rgba(12,10,26,.92) 60%)}
+.game--s::after{background:linear-gradient(100deg,rgba(30,28,24,.5),rgba(18,17,16,.93) 60%)}
 .game--j::after{background:linear-gradient(100deg,rgba(40,30,10,.45),rgba(22,18,14,.92) 60%)}
 .game--d::after{background:linear-gradient(100deg,rgba(8,40,40,.5),rgba(14,22,28,.92) 60%)}
 .game--g::after{background:linear-gradient(100deg,rgba(43,35,80,.45),rgba(30,24,52,.92) 60%)}
@@ -47,6 +48,7 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
 .game__art{position:relative;display:block;border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);transition:transform .3s}
 .game__art:hover{transform:translateY(-4px) rotate(-.4deg)}
 .game--m .game__art{outline:3px solid var(--m);outline-offset:-3px}
+.game--s .game__art{outline:3px solid var(--s);outline-offset:-3px}
 .game--j .game__art{outline:3px solid var(--j);outline-offset:-3px}
 .game--d .game__art{outline:3px solid var(--d);outline-offset:-3px}
 .game--g .game__art{outline:3px solid var(--g);outline-offset:-3px}
@@ -58,6 +60,7 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
 .game--g h2{color:var(--g)}
 .game--d h2{color:var(--d)}
 .game--j h2{color:var(--j)}
+.game--s h2{color:#f1ece0}
 .pitch{font-size:clamp(19px,2vw,22px);font-weight:600;margin-bottom:10px;line-height:1.35}
 .game__text>p:not(.pitch):not(.status):not(.extra){color:#d8d1e2}
 .status{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.04em;padding:4px 12px;border-radius:999px}
@@ -75,10 +78,17 @@ h1,h2,.brand{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-
 .btn--primary:hover{background:#6fe0c9}
 .game--g .btn--primary{background:var(--g);color:#2e2620}
 .game--g .btn--primary:hover{background:#f7d595}
+.game--s .btn--primary{background:#f1ece0;color:#1c1a16}
+.game--s .btn--primary:hover{background:#fff}
 .game--j .btn--primary{background:var(--j);color:#2a2005}
 .game--j .btn--primary:hover{background:#ffe07a}
 .game--d .btn--primary{background:var(--d);color:#2a0d08}
 .game--d .btn--primary:hover{background:#ff8c7a}
+.jams{padding-top:24px}
+.jams__head{padding:32px 8px 4px;border-top:1px solid var(--line)}
+.jams__head h2{font-size:clamp(26px,3vw,34px);font-weight:800;margin-bottom:6px}
+.jams__head p{color:var(--muted)}
+.jams .game h2{font-size:clamp(30px,4vw,44px)}
 .extra{margin-top:16px;font-size:14px;color:var(--muted)}
 
 .about{max-width:var(--wrap);margin:0 auto;padding:64px 16px;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;border-top:1px solid var(--line)}
